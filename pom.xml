@@ -24,7 +24,7 @@
 			<url>https://oss.sonatype.org/service/local/staging/deploy/maven2/</url>
 		</repository>
 	</distributionManagement>
-
+	fhbreiodcnvbsoimhdfbnviqslhbsvmoidvbmqifobzdbvmcaioqbfvumqebecuobfmbebqMOBQdbscqmbdcmzqb jmdqnùjcbùBNqbcmqb
 	<properties>
 		<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
 		<maven.compiler.source>1.8</maven.compiler.source>
